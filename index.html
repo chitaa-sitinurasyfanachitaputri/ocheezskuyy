@@ -1,0 +1,897 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>OCHEEZ | Sweet Dessert by Chita</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --pink: #e8a6bf;
+  --darkpink: #bd668d;
+  --lightpink: #fff0f5;
+  --cream: #fffaf5;
+  --text: #795469;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--text);
+  background-color: #fff8fb;
+
+  background-image:
+    linear-gradient(rgba(255,248,251,.78),
+    rgba(255,248,251,.78)),
+    url('https://i.pinimg.com/1200x/fe/bc/a7/febca7f0440f82eb0dc7a34c1b4d9f08.jpg');
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* HEADER */
+
+header {
+  min-height: 340px;
+  background:
+    linear-gradient(rgba(255,224,237,.12),
+    rgba(255,224,237,.12)),
+    url('https://i.pinimg.com/1200x/9c/53/2a/9c532a1e9b4a79a2d0860cd9e618fcb0.jpg');
+
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.header-content {
+  background: rgba(255,255,255,.78);
+  padding: 30px 45px;
+  border-radius: 30px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 10px 35px #c78ca333;
+  animation: appear 1s ease;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(45px, 9vw, 76px);
+  color: #c56e95;
+  letter-spacing: 5px;
+}
+
+.header-content p {
+  color: #a65c80;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+/* NAVBAR */
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255,240,246,.95);
+  backdrop-filter: blur(10px);
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  box-shadow: 0 3px 15px #dcaec522;
+}
+
+nav a {
+  text-decoration: none;
+  color: #a45b7e;
+  font-weight: 600;
+  font-size: 13px;
+  transition: .3s;
+}
+
+nav a:hover {
+  color: #e18aaa;
+}
+
+/* HERO */
+
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+  max-width: 1050px;
+  margin: auto;
+}
+
+.eyebrow {
+  color: #c16d91;
+  font-size: 13px;
+  letter-spacing: 3px;
+  font-weight: 600;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(35px, 6vw, 60px);
+  color: #bd6b91;
+  margin: 15px 0;
+}
+
+.hero p {
+  font-size: 14px;
+  line-height: 2;
+  max-width: 570px;
+  margin: auto;
+}
+
+.hero-button {
+  display: inline-block;
+  margin-top: 25px;
+  background: #d98eac;
+  color: white;
+  padding: 14px 30px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 7px 18px #d98eac55;
+  transition: .3s;
+}
+
+.hero-button:hover {
+  transform: translateY(-5px);
+  background: #bb668d;
+}
+
+/* GENERAL SECTION */
+
+section {
+  scroll-margin-top: 75px;
+}
+
+.section {
+  padding: 75px 8%;
+  text-align: center;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  color: #bd6b91;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  font-size: 13px;
+  color: #987487;
+}
+
+/* PRODUCTS */
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 45px auto 0;
+}
+
+.product-card {
+  background: rgba(255,255,255,.94);
+  border: 1px solid #f3d9e5;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px #b67d991b;
+  transition: .35s;
+  position: relative;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px #c78ca344;
+}
+
+.product-card img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  display: block;
+  transition: .5s;
+}
+
+.product-card:hover img {
+  transform: scale(1.04);
+}
+
+.product-info {
+  padding: 23px 17px 25px;
+}
+
+.product-info h3 {
+  font-family: 'Playfair Display', serif;
+  color: #b9668d;
+  font-size: 23px;
+}
+
+.product-info p {
+  font-size: 12px;
+  margin: 10px 0;
+  line-height: 1.8;
+}
+
+.price {
+  font-size: 21px;
+  font-weight: 800;
+  color: #c16b91;
+  margin: 12px 0;
+}
+
+.size {
+  font-size: 11px;
+  background: #fff0f5;
+  color: #a95c80;
+  display: inline-block;
+  padding: 7px 15px;
+  border-radius: 30px;
+}
+
+.add-button {
+  width: 100%;
+  border: none;
+  background: #e8b0c7;
+  color: white;
+  padding: 13px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 700;
+  margin-top: 17px;
+  transition: .3s;
+}
+
+.add-button:hover {
+  background: #bd668d;
+}
+
+/* PROMO */
+
+.promo {
+  background: linear-gradient(120deg,#f7dce8,#fff0e8);
+  border-radius: 30px;
+  max-width: 1000px;
+  margin: 25px auto;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.promo h2 {
+  font-family: 'Playfair Display',serif;
+  color: #bd668d;
+  font-size: 35px;
+}
+
+.promo p {
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+/* ABOUT */
+
+.about {
+  background: rgba(255,235,243,.88);
+  padding: 75px 20px;
+  text-align: center;
+}
+
+.about-content {
+  max-width: 720px;
+  margin: 20px auto;
+  line-height: 2;
+  font-size: 14px;
+}
+
+/* CART */
+
+.cart {
+  background: white;
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 10px 35px #bc839c25;
+  text-align: left;
+}
+
+.cart h2 {
+  text-align: center;
+  font-family: 'Playfair Display',serif;
+  color: #bd668d;
+  margin-bottom: 20px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px dashed #eccbd9;
+  font-size: 13px;
+}
+
+.cart-item button {
+  border: none;
+  background: #fff0f5;
+  color: #bd668d;
+  border-radius: 8px;
+  padding: 4px 9px;
+  cursor: pointer;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 0;
+  font-size: 18px;
+  font-weight: 800;
+  color: #bd668d;
+}
+
+.checkout {
+  display: block;
+  width: 100%;
+  border: none;
+  background: #c9789d;
+  color: white;
+  padding: 15px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.checkout:hover {
+  background: #a95179;
+}
+
+/* CONTACT */
+
+.contact {
+  background: #fff0f5;
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.contact-box {
+  background: white;
+  border-radius: 25px;
+  padding: 30px;
+  max-width: 550px;
+  margin: 30px auto 0;
+  box-shadow: 0 10px 25px #b67d991b;
+}
+
+.contact-box p {
+  font-size: 13px;
+  margin: 15px;
+}
+
+.contact-box a {
+  color: #bd668d;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* FOOTER */
+
+footer {
+  background:
+    linear-gradient(rgba(255,228,239,.24),
+    rgba(255,228,239,.24)),
+    url('https://i.pinimg.com/1200x/f3/80/4a/f3804a4ef5b7b3f9d2829de86e589ec9.jpg');
+
+  background-size: cover;
+  background-position: center;
+  min-height: 240px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+}
+
+.footer-box {
+  background: rgba(255,255,255,.83);
+  padding: 25px 35px;
+  border-radius: 25px;
+}
+
+.footer-box h2 {
+  font-family: 'Playfair Display',serif;
+  font-size: 32px;
+  color: #bd668d;
+}
+
+.footer-box p {
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+/* ANIMATION */
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media(max-width:750px) {
+  .products {
+    grid-template-columns: 1fr;
+    max-width: 380px;
+  }
+
+  .product-card img {
+    height: 260px;
+  }
+
+  nav {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  nav a {
+    font-size: 11px;
+  }
+
+  .header-content {
+    margin: 15px;
+    padding: 25px 20px;
+  }
+
+  .section {
+    padding: 55px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+  <div class="header-content">
+    <div class="logo">OCHEEZ ♡</div>
+    <p>SWEETNESS IN EVERY SPOON</p>
+    <p>♡ Made with Love by Chita ♡</p>
+  </div>
+</header>
+
+<!-- NAVIGATION -->
+
+<nav>
+  <a href="#home">HOME</a>
+  <a href="#menu">OUR MENU</a>
+  <a href="#about">ABOUT US</a>
+  <a href="#cart">MY CART</a>
+  <a href="#contact">CONTACT</a>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+  <div class="eyebrow">WELCOME TO OUR LITTLE DESSERT SHOP</div>
+
+  <h1>A Little Cup of Happiness ♡</h1>
+
+  <p>
+    Hai, Sweeties! Selamat datang di OCHEEZ.
+    Nikmati dessert Oreo Cheese yang lembut,
+    creamy, manis, dan dibuat dengan penuh cinta.
+    Temukan rasa favoritmu di sini! 🍓
+  </p>
+
+  <a href="#menu" class="hero-button">
+    EXPLORE OUR MENU ♡
+  </a>
+
+</section>
+
+<!-- MENU -->
+
+<section class="section" id="menu">
+
+  <h2 class="section-title">Our Sweet Menu</h2>
+
+  <p class="section-subtitle">
+    Three lovely flavors, one delicious happiness ♡
+  </p>
+
+  <div class="products">
+
+    <!-- STRAWBERRY -->
+
+    <div class="product-card">
+
+      <img
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwTHkJoqiW7ju7sSnBOJIRTns7-qQn7hTdllHXiikE2Q&s=10"
+        alt="Ocheez Strawberry">
+
+      <div class="product-info">
+        <h3>🍓 Strawberry</h3>
+
+        <p>
+          Sensasi strawberry yang manis
+          dengan cream cheese yang lembut.
+        </p>
+
+        <span class="size">200 ml / Pack</span>
+
+        <div class="price">Rp10.000</div>
+
+        <button class="add-button"
+          onclick="addCart('Strawberry')">
+          + Add to Cart ♡
+        </button>
+      </div>
+
+    </div>
+
+    <!-- OREO ORIGINAL -->
+
+    <div class="product-card">
+
+      <img
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI5lcPArDiNilc2iZe4yDsy4yzcW-NPifatebx6Hv9eA&s=10"
+        alt="Ocheez Oreo Original">
+
+      <div class="product-info">
+        <h3>🍪 Oreo Original</h3>
+
+        <p>
+          Perpaduan Oreo favorit dengan
+          cream cheese yang creamy dan lezat.
+        </p>
+
+        <span class="size">200 ml / Pack</span>
+
+        <div class="price">Rp10.000</div>
+
+        <button class="add-button"
+          onclick="addCart('Oreo Original')">
+          + Add to Cart ♡
+        </button>
+      </div>
+
+    </div>
+
+    <!-- CHOCO -->
+
+    <div class="product-card">
+
+      <img
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkvxNr1Gh5Dsr7UsJzvpikToRT7TWuaDBFgrR2iPhRgmiJ94_yUOvQAbgO&s=10"
+        alt="Ocheez Choco">
+
+      <div class="product-info">
+        <h3>🍫 Choco</h3>
+
+        <p>
+          Cokelat manis dan creamy
+          untuk pecinta dessert cokelat.
+        </p>
+
+        <span class="size">200 ml / Pack</span>
+
+        <div class="price">Rp10.000</div>
+
+        <button class="add-button"
+          onclick="addCart('Choco')">
+          + Add to Cart ♡
+        </button>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PROMO -->
+
+<section class="section">
+
+  <div class="promo">
+    <h2>Sweet Treats for You! 🎀</h2>
+
+    <p>
+      All flavors, one lovely price!
+    </p>
+
+    <h2 style="margin-top:15px;">
+      ONLY Rp10.000
+    </h2>
+
+    <p>One Pack • 200 ml • Full of Love ♡</p>
+  </div>
+
+</section>
+
+<!-- CART -->
+
+<section class="section" id="cart">
+
+  <h2 class="section-title">My Shopping Cart 🛍️</h2>
+
+  <p class="section-subtitle">
+    Your sweet choices are waiting!
+  </p>
+
+  <div class="cart">
+
+    <h2>♡ Your Order ♡</h2>
+
+    <div id="cart-list">
+      <p style="text-align:center">
+        Your cart is still empty ♡
+      </p>
+    </div>
+
+    <div class="total">
+      <span>Total</span>
+      <span id="total">Rp0</span>
+    </div>
+
+    <button class="checkout" onclick="checkout()">
+      ORDER VIA WHATSAPP 💌
+    </button>
+
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+  <h2 class="section-title">About OCHEEZ ♡</h2>
+
+  <div class="about-content">
+
+    <p>
+      OCHEEZ adalah sebuah brand dessert
+      yang menghadirkan perpaduan Oreo
+      dan cream cheese dengan cita rasa
+      yang istimewa.
+    </p>
+
+    <br>
+
+    <p>
+      Dibuat dengan penuh cinta oleh Chita,
+      OCHEEZ hadir dengan tiga pilihan rasa
+      spesial: Strawberry, Oreo Original,
+      dan Choco.
+    </p>
+
+    <br>
+
+    <p>
+      Karena setiap sendok punya cerita
+      dan setiap cup membawa kebahagiaan!
+    </p>
+
+    <br>
+
+    <h3 style="color:#bd668d">
+      Made with Love by Chita ♡
+    </h3>
+
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+  <h2 class="section-title">Contact & Order</h2>
+
+  <p class="section-subtitle">
+    Let's make your day sweeter! 💌
+  </p>
+
+  <div class="contact-box">
+
+    <p>👩🏻‍🍳 <b>Owner:</b> Chita</p>
+
+    <p>
+      📱 <b>WhatsApp:</b>
+      <a href="https://wa.me/62898675433">
+        0898675433
+      </a>
+    </p>
+
+    <p>
+      📍 <b>Address:</b>
+      [Masukkan alamat toko]
+    </p>
+
+    <p>
+      🌐 <b>Website:</b>
+      <a href="https://ocheezskuyy.com">
+        www.ocheezskuyy.com
+      </a>
+    </p>
+
+    <p>
+      💗 Thank you for supporting OCHEEZ!
+    </p>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <div class="footer-box">
+
+    <h2>OCHEEZ ♡</h2>
+
+    <p>Sweetness in Every Spoon!</p>
+
+    <p>Made with Love by Chita 🍓</p>
+
+    <p>© 2026 OCHEEZ. All Rights Reserved.</p>
+
+  </div>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+const price = 10000;
+
+let cart = {};
+
+function addCart(name) {
+
+  cart[name] = (cart[name] || 0) + 1;
+
+  updateCart();
+
+}
+
+function removeCart(name) {
+
+  if (!cart[name]) return;
+
+  cart[name]--;
+
+  if (cart[name] <= 0) {
+    delete cart[name];
+  }
+
+  updateCart();
+
+}
+
+function updateCart() {
+
+  const list = document.getElementById("cart-list");
+
+  let total = 0;
+
+  list.innerHTML = "";
+
+  for (let name in cart) {
+
+    let subtotal = cart[name] * price;
+
+    total += subtotal;
+
+    list.innerHTML += `
+      <div class="cart-item">
+
+        <span>
+          ${name} × ${cart[name]}
+        </span>
+
+        <span>
+          Rp${subtotal.toLocaleString("id-ID")}
+
+          <button onclick="removeCart('${name}')">
+            −
+          </button>
+
+        </span>
+
+      </div>
+    `;
+
+  }
+
+  if (Object.keys(cart).length === 0) {
+
+    list.innerHTML = `
+      <p style="text-align:center">
+        Your cart is still empty ♡
+      </p>
+    `;
+
+  }
+
+  document.getElementById("total").innerText =
+    "Rp" + total.toLocaleString("id-ID");
+
+}
+
+function checkout() {
+
+  if (Object.keys(cart).length === 0) {
+
+    alert("Yuk pilih dessert favoritmu dulu! ♡");
+
+    return;
+
+  }
+
+  let message = "Halo OCHEEZ! Aku mau pesan:%0A%0A";
+
+  let total = 0;
+
+  for (let name in cart) {
+
+    let subtotal = cart[name] * price;
+
+    total += subtotal;
+
+    message +=
+      "- " + name + " x " + cart[name] +
+      " = Rp" + subtotal.toLocaleString("id-ID") +
+      "%0A";
+
+  }
+
+  message +=
+    "%0ATotal: Rp" +
+    total.toLocaleString("id-ID") +
+    "%0A%0ANama pemesan:%0AAlamat pengiriman:%0ACatatan:";
+
+  const phone = "62898675433";
+
+  window.open(
+    "https://wa.me/" + phone + "?text=" + message,
+    "_blank"
+  );
+
+}
+
+</script>
+
+</body>
+</html>
